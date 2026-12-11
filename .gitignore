@@ -6,3 +6,4 @@
 **/.vite/
 **/*.pyc
 .DS_Store
+/README.md
